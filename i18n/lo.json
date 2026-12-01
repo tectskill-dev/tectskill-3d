@@ -4723,5 +4723,11 @@
  "Plants": "ພືດ",
  "Uncategorized": "ບໍ່ມີໝວດ",
  "Downloading the library…": "ກຳລັງດາວໂຫຼດຄັງ…",
- "Its shape gives no reliable measure — no takeoff": "ຮູບຊົງບໍ່ໃຫ້ຄ່າວັດທີ່ເຊື່ອຖືໄດ້ — ບໍ່ມີປະລິມານ"
+ "Its shape gives no reliable measure — no takeoff": "ຮູບຊົງບໍ່ໃຫ້ຄ່າວັດທີ່ເຊື່ອຖືໄດ້ — ບໍ່ມີປະລິມານ",
+ "Whole text": "ຂໍ້ຄວາມທັງໝົດ",
+ "Letter body": "ຕົວພະຍັນຊະນະ",
+ "Height measures:": "ຄວາມສູງວັດຈາກ:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "ຂໍ້ຄວາມທັງໝົດ: ຈາກຈຸດຕໍ່າສຸດຫາຈຸດສູງສຸດ ລວມທັງວັນນະຍຸດ ແລະ ເຄື່ອງໝາຍຕ່າງໆ. ຕົວພະຍັນຊະນະ: ຄວາມສູງຂອງຕົວອັກສອນພື້ນຖານໜຶ່ງຕົວ (H ຫຼື ก ໃນພາສາໄທ) ເຄື່ອງໝາຍທາງເທິງ ແລະ ລຸ່ມຈະຢູ່ນອກຄວາມສູງນີ້. ອັດຕະໂນມັດ: ໃຊ້ຕົວພະຍັນຊະນະສຳລັບຂໍ້ຄວາມພາສາໄທ ແລະ ຂໍ້ຄວາມທັງໝົດສຳລັບພາສາອື່ນ.",
+ "Thai edition by": "ສະບັບພາສາໄທໂດຍ",
+ "Source code of this edition": "ຊອດໂຄດຂອງສະບັບນີ້"
 }

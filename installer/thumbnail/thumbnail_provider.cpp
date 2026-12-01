@@ -37,10 +37,10 @@
 #pragma comment(lib, "ole32.lib")
 #pragma comment(lib, "windowscodecs.lib")
 
-// {78547A98-072B-4C96-98A2-EFE80F7C48FA} — never change it: the installer
+// {07E1FA13-CB84-50ED-AED6-0711D5AD4EAD} — never change it: the installer
 // registers this CLSID, and an upgrade must find the same one.
 static const CLSID CLSID_IgzThumbnailProvider = {
-    0x78547a98, 0x072b, 0x4c96, {0x98, 0xa2, 0xef, 0xe8, 0x0f, 0x7c, 0x48, 0xfa}};
+    0x07e1fa13, 0xcb84, 0x50ed, {0xae, 0xd6, 0x07, 0x11, 0xd5, 0xad, 0x4e, 0xad}};
 
 static long g_objects = 0;
 static long g_locks = 0;

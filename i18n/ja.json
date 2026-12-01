@@ -4720,5 +4720,11 @@
  "Plants": "植物",
  "Uncategorized": "未分類",
  "Downloading the library…": "ライブラリをダウンロード中…",
- "Its shape gives no reliable measure — no takeoff": "形状から信頼できる寸法が得られません — 数量なし"
+ "Its shape gives no reliable measure — no takeoff": "形状から信頼できる寸法が得られません — 数量なし",
+ "Whole text": "テキスト全体",
+ "Letter body": "文字本体",
+ "Height measures:": "高さの基準:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "テキスト全体: 最も低い点から最も高い点まで。アクセントや声調記号を含みます。文字本体: 基本となる1文字の高さ（H、タイ語では ก）。上下の記号はその外側に付きます。自動: タイ語のテキストは文字本体、それ以外はテキスト全体。",
+ "Thai edition by": "タイ語版の制作:",
+ "Source code of this edition": "この版のソースコード"
 }

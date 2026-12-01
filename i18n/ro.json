@@ -4719,5 +4719,11 @@
  "Plants": "Plante",
  "Uncategorized": "Fără categorie",
  "Downloading the library…": "Se descarcă biblioteca…",
- "Its shape gives no reliable measure — no takeoff": "Forma sa nu dă o măsură sigură — fără antemăsurătoare"
+ "Its shape gives no reliable measure — no takeoff": "Forma sa nu dă o măsură sigură — fără antemăsurătoare",
+ "Whole text": "Tot textul",
+ "Letter body": "Corpul literei",
+ "Height measures:": "Înălțimea măsoară:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Tot textul: de la cel mai jos la cel mai înalt punct, inclusiv accentele și semnele tonale. Corpul literei: înălțimea unei litere de bază (H sau ก în thailandeză); semnele de deasupra și de dedesubt se adaugă. Automat: corpul literei pentru text thailandez, tot textul în rest.",
+ "Thai edition by": "Ediție thailandeză de",
+ "Source code of this edition": "Codul sursă al acestei ediții"
 }

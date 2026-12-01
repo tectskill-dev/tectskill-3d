@@ -90,8 +90,8 @@ from PySide6.QtCore import QEvent, QObject, Qt, QPointF, QRectF, QSize
 _HAND_EVENTS = frozenset((QEvent.MouseMove, QEvent.MouseButtonPress,
                           QEvent.MouseButtonRelease, QEvent.KeyPress,
                           QEvent.Wheel))
-from PySide6.QtGui import (QColor, QImage, QImageReader, QMatrix4x4, QPainter,
-                           QVector3D)
+from PySide6.QtGui import (QColor, QFont, QImage, QImageReader, QMatrix4x4,
+                           QPainter, QVector3D)
 
 from core.group import Group, effective_material
 from core import layers as _layers
@@ -2766,6 +2766,71 @@ def _ray_triangle(
     if t < eps:
         return None
     return t
+
+
+#: (text, font key, dpi) → (ink above baseline, ink below) in pixels.
+_LABEL_INK_CACHE: dict = {}
+
+
+def _label_font(point_size: int) -> QFont:
+    """The face leader texts are drawn and picked in: the app's bundled
+    text face (Sarabun — see core/fonts.py), bold, so a label reads the same
+    in the viewport as on the sheet, and Thai has a face of its own instead
+    of a per-machine fallback."""
+    from core.fonts import resolve_family
+    font = QFont(resolve_family(""))
+    font.setPointSize(point_size)
+    font.setBold(True)
+    return font
+
+
+def _label_line_ink(text: str, font: QFont, device=None) -> tuple:
+    """How far the glyphs of one line really reach above and below their
+    baseline (pixels), marks positioned by the shaper included. Font
+    metrics do not tell: Thai stacks a vowel AND a tone mark over the
+    consonant (ที่, ปู่) and hangs ุ ู under it, past both the ascent and
+    the descent, and ``tightBoundingRect`` ignores the stacking."""
+    dpi = device.logicalDpiY() if device is not None else 0
+    key = (text, font.key(), dpi)
+    hit = _LABEL_INK_CACHE.get(key)
+    if hit is not None:
+        return hit
+    from PySide6.QtGui import QPainterPath, QTextLayout
+    layout = (QTextLayout(text, font, device) if device is not None
+              else QTextLayout(text, font))
+    layout.beginLayout()
+    line = layout.createLine()
+    layout.endLayout()
+    ink = QPainterPath()
+    for run in layout.glyphRuns():
+        raw = run.rawFont()
+        for glyph, pos in zip(run.glyphIndexes(), run.positions()):
+            path = raw.pathForGlyph(glyph)
+            path.translate(pos.x(), pos.y() - line.ascent())
+            ink.addPath(path)
+    if ink.isEmpty():
+        result = (0.0, 0.0)
+    else:
+        r = ink.boundingRect()
+        result = (max(0.0, -r.top()), max(0.0, r.bottom()))
+    if len(_LABEL_INK_CACHE) > 4096:
+        _LABEL_INK_CACHE.clear()
+    _LABEL_INK_CACHE[key] = result
+    return result
+
+
+def _label_baselines(lines, fm, font: QFont, device=None) -> list:
+    """Offset of every line's baseline from the first one's. One
+    ``fm.height()`` apart — as always for Latin — unless the ink of two
+    neighbouring lines would touch, then just far enough apart to keep a
+    2 px gap (a Thai line of stacked tone marks under a line with ุ ู)."""
+    out = [0.0]
+    for prev, nxt in zip(lines, lines[1:]):
+        below = _label_line_ink(prev, font, device)[1]
+        above = _label_line_ink(nxt, font, device)[0]
+        out.append(out[-1] + max(float(fm.height()),
+                                 math.ceil(below + above + 2.0)))
+    return out
 
 
 def _point_to_segment_distance_2d(p, a, b) -> float:

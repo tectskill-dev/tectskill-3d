@@ -39,6 +39,7 @@ datas = [
     ('resources/mime/*.xml',       'resources/mime'),
     ('resources/colors/*.json',    'resources/colors'),
     ('resources/bim/*.json',       'resources/bim'),
+    ('resources/fonts/sarabun/*',  'resources/fonts/sarabun'),
     ('resources/textures/*.png',   'resources/textures'),
     ('resources/textures/library.json', 'resources/textures'),
     # Factory window layout (Marco's toolbar arrangement, harvested

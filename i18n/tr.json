@@ -4719,5 +4719,11 @@
  "Plants": "Bitkiler",
  "Uncategorized": "Kategorisiz",
  "Downloading the library…": "Kütüphane indiriliyor…",
- "Its shape gives no reliable measure — no takeoff": "Biçimi güvenilir bir ölçü vermiyor — metraj yok"
+ "Its shape gives no reliable measure — no takeoff": "Biçimi güvenilir bir ölçü vermiyor — metraj yok",
+ "Whole text": "Tüm metin",
+ "Letter body": "Harf gövdesi",
+ "Height measures:": "Yükseklik ölçümü:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Tüm metin: en alçak noktadan en yükseğe, aksan ve ton işaretleri dahil. Harf gövdesi: tek bir temel harfin yüksekliği (H ya da Tay dilinde ก); üstteki ve alttaki işaretler buna eklenir. Otomatik: Tay metni için harf gövdesi, diğerlerinde tüm metin.",
+ "Thai edition by": "Tayca sürüm:",
+ "Source code of this edition": "Bu sürümün kaynak kodu"
 }

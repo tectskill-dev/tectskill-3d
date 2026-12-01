@@ -4723,5 +4723,12 @@
  "Plants": "ต้นไม้",
  "Uncategorized": "ไม่มีหมวดหมู่",
  "Downloading the library…": "กำลังดาวน์โหลดคลัง…",
- "Its shape gives no reliable measure — no takeoff": "รูปทรงไม่ให้ค่าวัดที่เชื่อถือได้ — ไม่มีปริมาณงาน"
+ "Its shape gives no reliable measure — no takeoff": "รูปทรงไม่ให้ค่าวัดที่เชื่อถือได้ — ไม่มีปริมาณงาน",
+ "Whole text": "ทั้งข้อความ",
+ "Letter body": "ตัวพยัญชนะ",
+ "Height measures:": "ความสูงวัดจาก:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "ทั้งข้อความ: จากจุดต่ำสุดถึงสูงสุด รวมวรรณยุกต์และเครื่องหมายต่าง ๆ ตัวพยัญชนะ: ความสูงของตัวอักษรฐานหนึ่งตัว (H หรือ ก ในภาษาไทย) เครื่องหมายบนและล่างจะสูงเกินออกไป อัตโนมัติ: ใช้ตัวพยัญชนะสำหรับข้อความไทย และทั้งข้อความสำหรับภาษาอื่น",
+ "Thai edition by": "ฉบับภาษาไทยโดย",
+ "Based on IngeTrazo, created by": "พัฒนาต่อยอดจาก IngeTrazo ซึ่งสร้างโดย",
+ "Source code of this edition": "ซอร์สโค้ดของฉบับนี้"
 }

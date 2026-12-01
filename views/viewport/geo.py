@@ -11,6 +11,7 @@ from PySide6.QtGui import (QColor, QFont, QMatrix4x4, QPainter, QPen,
                            QPolygonF, QVector3D, QVector4D)
 from PySide6.QtOpenGL import QOpenGLTexture
 from core.i18n import tr
+from views.viewport._support import _label_baselines
 from views.viewport._support import (GL_LINES, GL_TRIANGLES, GL_DEPTH_TEST,
                                      GL_POLYGON_OFFSET_FILL, GL_FALSE, GL_TRUE,
                                      GL_MAX_TEXTURE_SIZE,
@@ -1002,10 +1003,13 @@ class GeoMixin:
         fm = painter.fontMetrics()
         lines = text.split("\n")
         tw = max(fm.horizontalAdvance(ln) for ln in lines)
-        th = fm.height() * len(lines)
+        # Translated captions (พื้นที่, ความยาวรอบรูป) stack marks past the
+        # font's line height: space the lines by their real ink.
+        offs = _label_baselines(lines, fm, font, painter.device())
+        th = int(math.ceil(offs[-1])) + fm.height()
         x, y = q[0] - tw / 2, q[1] - th / 2
         painter.fillRect(int(x) - 5, int(y) - 3, tw + 10, th + 6,
                          QColor(20, 24, 30, 190))
         painter.setPen(QColor(255, 255, 255))
-        for i, ln in enumerate(lines):
-            painter.drawText(QPointF(x, y + fm.ascent() + i * fm.height()), ln)
+        for ln, dy in zip(lines, offs):
+            painter.drawText(QPointF(x, y + fm.ascent() + dy), ln)

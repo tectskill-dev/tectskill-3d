@@ -4720,5 +4720,11 @@
  "Plants": "植物",
  "Uncategorized": "未分类",
  "Downloading the library…": "正在下载库…",
- "Its shape gives no reliable measure — no takeoff": "其形状无法给出可靠的测量值 — 无工程量"
+ "Its shape gives no reliable measure — no takeoff": "其形状无法给出可靠的测量值 — 无工程量",
+ "Whole text": "整段文字",
+ "Letter body": "字母主体",
+ "Height measures:": "高度测量：",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "整段文字：从最低点到最高点，含重音符号和声调符号。字母主体：一个基本字母的高度（H，泰文为 ก）；上下方的符号另外叠加。自动：泰文使用字母主体，其他情况使用整段文字。",
+ "Thai edition by": "泰文版制作:",
+ "Source code of this edition": "此版本的源代码"
 }

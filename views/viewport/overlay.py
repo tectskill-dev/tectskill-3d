@@ -11,6 +11,7 @@ from PySide6.QtCore import Qt, QPointF, QRectF
 from PySide6.QtGui import QColor, QFont, QPainter, QPen, QPolygonF, QVector3D
 from core.i18n import tr
 from core.snap import SnapResult
+from views.viewport._support import _label_baselines, _label_font
 from views.viewport._support import (label_clear_of, EDIT_BOX_PAD_MIN_PX,
                                      EDIT_BOX_PAD_MAX_PX, EDIT_BOX_PAD_RATIO,
                                      shown_guides, _point_in_screen_hull)
@@ -666,11 +667,10 @@ class OverlayMixin:
         default_ink = QColor(col[0], col[1], col[2])
         sel_ink = QColor(243, 115, 41)
         selection = self.scene.selection
-        font = QFont()
-        font.setPointSize(int(style.get("font_size", 9)))
-        font.setBold(True)
+        font = _label_font(int(style.get("font_size", 9)))
         painter.setFont(font)
         fm = painter.fontMetrics()
+        device = painter.device()
         for lab in labels:
             if not self.scene.entity_visible(lab):      # hidden layer
                 continue
@@ -690,8 +690,9 @@ class OverlayMixin:
             lines = lab.text.splitlines() or [""]
             x = self._text_block_x(
                 p_pos, p_anchor, max(fm.horizontalAdvance(ln) for ln in lines))
-            for i, line in enumerate(lines):
-                y = p_pos[1] - 4 + i * fm.height()
+            for line, dy in zip(lines, _label_baselines(lines, fm, font,
+                                                        device)):
+                y = p_pos[1] - 4 + dy
                 painter.setPen(QPen(QColor(255, 255, 255, 230)))
                 painter.drawText(QPointF(x + 1, y + 1), line)
                 painter.setPen(QPen(ink))

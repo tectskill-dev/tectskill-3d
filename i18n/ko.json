@@ -4720,5 +4720,11 @@
  "Plants": "식물",
  "Uncategorized": "분류 없음",
  "Downloading the library…": "라이브러리 다운로드 중…",
- "Its shape gives no reliable measure — no takeoff": "형상에서 신뢰할 수 있는 치수를 얻을 수 없음 — 물량 없음"
+ "Its shape gives no reliable measure — no takeoff": "형상에서 신뢰할 수 있는 치수를 얻을 수 없음 — 물량 없음",
+ "Whole text": "텍스트 전체",
+ "Letter body": "글자 본체",
+ "Height measures:": "높이 기준:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "텍스트 전체: 가장 낮은 점부터 가장 높은 점까지이며 악센트와 성조 기호를 포함합니다. 글자 본체: 기본 글자 하나의 높이(H, 태국어는 ก)이며 위아래 기호는 그 바깥에 붙습니다. 자동: 태국어 텍스트는 글자 본체, 그 외에는 텍스트 전체.",
+ "Thai edition by": "태국어판 제작:",
+ "Source code of this edition": "이 판의 소스 코드"
 }

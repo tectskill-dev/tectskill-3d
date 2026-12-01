@@ -4723,5 +4723,11 @@
  "Plants": "Растения",
  "Uncategorized": "Без категория",
  "Downloading the library…": "Изтегляне на библиотеката…",
- "Its shape gives no reliable measure — no takeoff": "Формата не дава надеждна мярка — няма количество"
+ "Its shape gives no reliable measure — no takeoff": "Формата не дава надеждна мярка — няма количество",
+ "Whole text": "Целият текст",
+ "Letter body": "Тяло на буквата",
+ "Height measures:": "Височината се мери по:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Целият текст: от най-ниската до най-високата точка, включително ударения и тонови знаци. Тяло на буквата: височината на една основна буква (H или ก на тайландски); знаците отгоре и отдолу се добавят към нея. Автоматично: тяло на буквата за тайландски текст, иначе целият текст.",
+ "Thai edition by": "Тайландско издание от",
+ "Source code of this edition": "Изходен код на това издание"
 }

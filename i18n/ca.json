@@ -4722,5 +4722,11 @@
  "Plants": "Plantes",
  "Uncategorized": "Sense categoria",
  "Downloading the library…": "S'està baixant la biblioteca…",
- "Its shape gives no reliable measure — no takeoff": "La seva forma no dona una mesura fiable — sense amidament"
+ "Its shape gives no reliable measure — no takeoff": "La seva forma no dona una mesura fiable — sense amidament",
+ "Whole text": "Tot el text",
+ "Letter body": "Cos de la lletra",
+ "Height measures:": "L'alçada mesura:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Tot el text: del punt més baix al més alt, accents i signes tonals inclosos. Cos de la lletra: l'alçada d'una lletra base (H, o ก en tai); els signes de dalt i de baix s'hi afegeixen. Automàtic: cos de la lletra per al text tai, tot el text en els altres casos.",
+ "Thai edition by": "Edició tailandesa per",
+ "Source code of this edition": "Codi font d'aquesta edició"
 }

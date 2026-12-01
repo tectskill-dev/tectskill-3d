@@ -4720,5 +4720,11 @@
  "Plants": "Pflanzen",
  "Uncategorized": "Ohne Kategorie",
  "Downloading the library…": "Bibliothek wird heruntergeladen…",
- "Its shape gives no reliable measure — no takeoff": "Die Form ergibt kein verlässliches Maß — keine Menge"
+ "Its shape gives no reliable measure — no takeoff": "Die Form ergibt kein verlässliches Maß — keine Menge",
+ "Whole text": "Ganzer Text",
+ "Letter body": "Buchstabenkörper",
+ "Height measures:": "Höhe misst:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Ganzer Text: vom tiefsten zum höchsten Punkt, Akzente und Tonzeichen eingeschlossen. Buchstabenkörper: die Höhe eines Grundbuchstabens (H, oder ก im Thailändischen); Zeichen darüber und darunter kommen hinzu. Automatisch: Buchstabenkörper für thailändischen Text, sonst ganzer Text.",
+ "Thai edition by": "Thailändische Ausgabe von",
+ "Source code of this edition": "Quellcode dieser Ausgabe"
 }

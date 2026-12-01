@@ -6,6 +6,7 @@ from __future__ import annotations
 import math
 import time as _time_mod
 from PySide6.QtGui import QFont, QFontMetrics, QVector3D, QVector4D
+from views.viewport._support import _label_baselines, _label_font, _label_line_ink
 from views.viewport._support import (_PERF, _NO_SPAN_GRID, _SPAN_GRID_MIN,
                                      _plog, _active_cut, _snap_context_of,
                                      _inst_proto_of, _PickWarm,
@@ -2361,9 +2362,7 @@ class PickingMixin:
         if not labels:
             return None
         style = getattr(self.scene, "dimension_style", {})
-        font = QFont()
-        font.setPointSize(int(style.get("font_size", 9)))
-        font.setBold(True)
+        font = _label_font(int(style.get("font_size", 9)))
         # Measured on THIS widget, as the painter that draws the labels
         # does: bare QFontMetrics(font) reads the primary screen's DPI, and
         # on a scaled display the glyph box it gave missed the letters
@@ -2371,6 +2370,7 @@ class PickingMixin:
         from PySide6.QtGui import QPaintDevice
         fm = (QFontMetrics(font, self) if isinstance(self, QPaintDevice)
               else QFontMetrics(font))        # the test stubs bind this
+        device = self if isinstance(self, QPaintDevice) else None
         projector = getattr(self, "_pixel_projector", None)
         project = projector() if projector is not None else self._world_to_pixel
         ascent, descent, line_height = fm.ascent(), fm.descent(), fm.height()
@@ -2383,18 +2383,25 @@ class PickingMixin:
                 continue
             lines = lab.text.splitlines() or [""]
             first = pp[1] - 4
-            last = first + (len(lines) - 1) * line_height
-            in_band = first - ascent - 3 <= screen_y <= last + descent + 3
+            # Lines are _label_baselines apart and each reaches as far as
+            # its ink (Thai stacked marks), mirror of _draw_text_labels.
+            offs = _label_baselines(lines, fm, font, device)
+            inks = [_label_line_ink(line, font, device) for line in lines]
+            top = first - max([ascent] + [a for a, _ in inks[:1]])
+            last = first + offs[-1]
+            bottom = last + max(descent, inks[-1][1])
+            in_band = top - 3 <= screen_y <= bottom + 3
             if rect_only and not in_band:
                 continue
             pa = project(lab.anchor)
             if in_band:
                 widths = [fm.horizontalAdvance(line) for line in lines]
                 x0 = self._text_block_x(pp, pa, max(widths))
-                for i, width in enumerate(widths):
-                    base = first + i * line_height
+                for width, dy, (above, below) in zip(widths, offs, inks):
+                    base = first + dy
                     if (x0 - 3 <= screen_x <= x0 + width + 3
-                            and base - ascent - 3 <= screen_y <= base + descent + 3):
+                            and base - max(ascent, above) - 3 <= screen_y
+                            <= base + max(descent, below) + 3):
                         return lab
             if rect_only:
                 continue

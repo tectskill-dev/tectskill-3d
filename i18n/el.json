@@ -4719,5 +4719,11 @@
  "Plants": "Φυτά",
  "Uncategorized": "Χωρίς κατηγορία",
  "Downloading the library…": "Λήψη της βιβλιοθήκης…",
- "Its shape gives no reliable measure — no takeoff": "Το σχήμα του δεν δίνει αξιόπιστη μέτρηση — χωρίς επιμέτρηση"
+ "Its shape gives no reliable measure — no takeoff": "Το σχήμα του δεν δίνει αξιόπιστη μέτρηση — χωρίς επιμέτρηση",
+ "Whole text": "Όλο το κείμενο",
+ "Letter body": "Σώμα γράμματος",
+ "Height measures:": "Το ύψος μετρά:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Όλο το κείμενο: από το χαμηλότερο ως το υψηλότερο σημείο, μαζί με τόνους και διακριτικά. Σώμα γράμματος: το ύψος ενός βασικού γράμματος (H, ή ก στα ταϊλανδικά)· τα σημάδια πάνω και κάτω προστίθενται. Αυτόματο: σώμα γράμματος για ταϊλανδικό κείμενο, όλο το κείμενο αλλιώς.",
+ "Thai edition by": "Ταϊλανδική έκδοση από",
+ "Source code of this edition": "Πηγαίος κώδικας αυτής της έκδοσης"
 }

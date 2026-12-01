@@ -4720,5 +4720,11 @@
  "Plants": "Plantes",
  "Uncategorized": "Sans catégorie",
  "Downloading the library…": "Téléchargement de la bibliothèque…",
- "Its shape gives no reliable measure — no takeoff": "Sa forme ne donne pas de mesure fiable — pas de métré"
+ "Its shape gives no reliable measure — no takeoff": "Sa forme ne donne pas de mesure fiable — pas de métré",
+ "Whole text": "Texte entier",
+ "Letter body": "Corps de lettre",
+ "Height measures:": "La hauteur mesure :",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Texte entier : du point le plus bas au plus haut, accents et marques tonales compris. Corps de lettre : la hauteur d'une lettre de base (H, ou ก en thaï) ; les marques au-dessus et au-dessous s'y ajoutent. Automatique : corps de lettre pour un texte thaï, texte entier sinon.",
+ "Thai edition by": "Édition thaïe par",
+ "Source code of this edition": "Code source de cette édition"
 }

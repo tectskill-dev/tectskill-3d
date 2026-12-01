@@ -4719,5 +4719,11 @@
  "Plants": "Landareak",
  "Uncategorized": "Kategoriarik gabe",
  "Downloading the library…": "Liburutegia deskargatzen…",
- "Its shape gives no reliable measure — no takeoff": "Bere formak ez du neurri fidagarririk ematen — neurketarik gabe"
+ "Its shape gives no reliable measure — no takeoff": "Bere formak ez du neurri fidagarririk ematen — neurketarik gabe",
+ "Whole text": "Testu osoa",
+ "Letter body": "Letraren gorputza",
+ "Height measures:": "Altuerak neurtzen du:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Testu osoa: puntu baxuenetik altuenera, azentuak eta tonu-markak barne. Letraren gorputza: oinarrizko letra baten altuera (H, edo ก thaieraz); goiko eta beheko markak gehitu egiten zaizkio. Automatikoa: letraren gorputza thai testurako, testu osoa bestela.",
+ "Thai edition by": "Thailandiar edizioa:",
+ "Source code of this edition": "Edizio honen iturburu-kodea"
 }

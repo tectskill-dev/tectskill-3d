@@ -4723,5 +4723,11 @@
  "Plants": "Tanaman",
  "Uncategorized": "Tanpa kategori",
  "Downloading the library…": "Mengunduh pustaka…",
- "Its shape gives no reliable measure — no takeoff": "Bentuknya tidak memberikan ukuran yang andal — tanpa volume pekerjaan"
+ "Its shape gives no reliable measure — no takeoff": "Bentuknya tidak memberikan ukuran yang andal — tanpa volume pekerjaan",
+ "Whole text": "Seluruh teks",
+ "Letter body": "Badan huruf",
+ "Height measures:": "Tinggi diukur dari:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Seluruh teks: dari titik terendah ke tertinggi, termasuk aksen dan tanda nada. Badan huruf: tinggi satu huruf dasar (H, atau ก dalam bahasa Thai); tanda di atas dan di bawah menambahinya. Otomatis: badan huruf untuk teks Thai, seluruh teks untuk lainnya.",
+ "Thai edition by": "Edisi Thai oleh",
+ "Source code of this edition": "Kode sumber edisi ini"
 }
