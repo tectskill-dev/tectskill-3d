@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import threading
+from core.brand import APP_NAME
 import zipfile
 
 import pytest
@@ -792,7 +793,7 @@ def test_successful_install_uses_inline_status_without_success_popup(
         app.processEvents()
         assert installed == ["sample"]
         assert information == []
-        assert "Restart IngeTrazo" in dialog._install_status.text()
+        assert f"Restart {APP_NAME}" in dialog._install_status.text()
         assert not dialog._install_retry.isVisible()
     finally:
         dialog.close()
@@ -908,7 +909,7 @@ def test_catalog_install_downloads_with_progress_then_installs(
         reply.finished.emit()
         app.processEvents()
         assert installed == [("sample", payload)]
-        assert "Restart IngeTrazo" in dialog._install_status.text()
+        assert f"Restart {APP_NAME}" in dialog._install_status.text()
     finally:
         dialog.close()
         dialog.deleteLater()
