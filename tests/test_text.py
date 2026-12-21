@@ -290,12 +290,17 @@ def test_pick_text_label_hits_the_drawn_block():
     scene = Scene()
     lab = TextLabel(QVector3D(3, 0, 0), QVector3D(-2, 0, 0), "Pileta\nNivel de agua")
     scene.text_labels.append(lab)
-    font = QFont()
-    font.setPointSize(9)
-    font.setBold(True)
+    # TectSkill-3D: leader texts are drawn and picked in the bundled face,
+    # lines spaced by their real ink (views/viewport/_support.py).
+    from views.viewport._support import (_label_baselines, _label_font,
+                                         _label_line_ink)
+    font = _label_font(9)
     fm = QFontMetrics(font)
-    widths = [fm.horizontalAdvance(line) for line in lab.text.splitlines()]
+    lines = lab.text.splitlines()
+    widths = [fm.horizontalAdvance(line) for line in lines]
     x0 = 100 - 6 - max(widths)
+    second = _label_baselines(lines, fm, font)[1]
+    below = max(fm.descent(), _label_line_ink(lines[1], font)[1])
 
     class _VP:
         pick_threshold_px = 8.0
@@ -309,7 +314,7 @@ def test_pick_text_label_hits_the_drawn_block():
     pick = Viewport.pick_text_label.__get__(vp)
     assert pick(x0 + widths[0] / 2, 96, rect_only=True) is lab
     assert pick(106, 96, rect_only=True) is None
-    bottom = 96 + fm.height() + fm.descent() + 3
+    bottom = int(96 + second + below + 3)
     assert pick(x0 + widths[1] / 2, bottom, rect_only=True) is lab
     assert pick(x0 + widths[1] / 2, bottom + 1, rect_only=True) is None
     assert pick(200, 100, rect_only=True) is None

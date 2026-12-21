@@ -42,7 +42,7 @@ from views import document_thumbnail  # noqa: E402
 
 _app = QApplication.instance() or QApplication([])
 
-CLSID = "78547A98-072B-4C96-98A2-EFE80F7C48FA"
+CLSID = "07E1FA13-CB84-50ED-AED6-0711D5AD4EAD"
 IID_IClassFactory = "00000001-0000-0000-C000-000000000046"
 IID_IInitializeWithStream = "B824B49D-22AC-4161-AC8A-9916E8FA3F7F"
 IID_IThumbnailProvider = "E357FCCD-A995-4576-B01F-234630154E96"

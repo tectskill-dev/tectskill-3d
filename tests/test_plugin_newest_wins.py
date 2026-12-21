@@ -14,6 +14,7 @@ from PySide6.QtWidgets import QApplication, QLabel, QPushButton
 
 from core import extensions
 from core.extensions import discover_plugins, is_newer_version
+from core.brand import APP_NAME
 
 
 def _package(folder, name, version=None, managed_version=None,
@@ -132,7 +133,7 @@ def test_the_manager_shows_the_included_one_as_included(tmp_path,
                                                         monkeypatch):
     labels, buttons, installed = _manager_row(monkeypatch, tmp_path, "0.30.0")
     assert "INCLUDED" in labels
-    assert "Included with IngeTrazo · v0.30.1" in labels
+    assert f"Included with {APP_NAME} · v0.30.1" in labels
     assert buttons.get("Up to date") is False
     assert "Download" not in buttons
     assert installed == ["studio"]
@@ -141,7 +142,7 @@ def test_the_manager_shows_the_included_one_as_included(tmp_path,
 def test_a_newer_catalog_version_can_still_be_downloaded(tmp_path,
                                                          monkeypatch):
     labels, buttons, _ = _manager_row(monkeypatch, tmp_path, "0.31.0")
-    assert "Included with IngeTrazo · v0.30.1" in labels
+    assert f"Included with {APP_NAME} · v0.30.1" in labels
     assert buttons.get("Download") is True
 
 
@@ -149,5 +150,5 @@ def test_an_older_user_copy_says_the_included_one_runs(tmp_path,
                                                        monkeypatch):
     labels, _buttons, _ = _manager_row(monkeypatch, tmp_path, "0.30.0",
                                        user_version="0.29.0")
-    assert ("The copy included with IngeTrazo (v0.30.1) is the one that "
+    assert (f"The copy included with {APP_NAME} (v0.30.1) is the one that "
             "runs.") in labels
