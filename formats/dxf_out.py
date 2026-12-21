@@ -24,6 +24,20 @@ DXF_VERSION = "R2000"
 _INSUNITS = {"m": 6, "cm": 5, "mm": 4, "in": 1, "in-frac": 1,
              "ft": 2, "ft-in": 2, "ft-in-frac": 2}
 
+
+def _dxf_unicode(text: str) -> str:
+    """Escape every non-ASCII character as ``\\U+XXXX`` — the DXF R12
+    convention AutoCAD, ezdxf and LibreCAD read back as Unicode. Writing
+    the file as ASCII with ``errors="replace"`` turned Thai (and accented
+    Spanish) layer names into ``???``, merging different views' layers."""
+    return "".join(c if ord(c) < 128 else f"\\U+{ord(c):04X}" for c in text)
+
+
+def _layer_name(name: str) -> str:
+    return _dxf_unicode(
+        (name or "VISTA").strip().upper().replace(" ", "_") or "VISTA")
+
+
 #: The line types a view export may declare: description and pattern in
 #: metres at 1:1 (dash > 0, gap < 0, dot 0); the CAD's LTSCALE adapts them
 #: to the plot scale.

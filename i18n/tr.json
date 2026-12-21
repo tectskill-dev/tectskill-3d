@@ -5558,5 +5558,11 @@
  "Fixes for the location map, Move's rotation grips, typed values, the Line tool, snapping, long thin rectangles, .skp thumbnails and the extension manager's downloads on Windows, and DWG conversion with a Cancel button. DXF export in the document's units.": "Konum haritası, Taşı aracının döndürme tutamaçları, girilen değerler, Çizgi aracı, yakalama, uzun ve ince dikdörtgenler, .skp küçük resimleri, Windows'ta eklenti yöneticisinin indirmeleri için düzeltmeler ve İptal düğmeli DWG dönüşümü. Belgenin birimlerinde DXF dışa aktarımı.",
  "DXF polyface and mesh entities imported as faces, merged part by part. The request that started the game engine for extensions.": "DXF çok yüzlü ağ ve örgü varlıklarının parça parça birleştirilerek yüzey olarak içe aktarılması. Eklentiler için oyun motorunu başlatan istek.",
  "Fixes for reopened dimensions, New's materials, the extension manager, face areas, textures on rotated groups, unnamed groups and .skp scale, and a faster viewer. Cut Opening's layers, and Camera from Photo no longer mirrored.": "Yeniden açılan ölçüler, Yeni komutundaki malzemeler, eklenti yöneticisi, yüzey alanları, döndürülmüş gruplardaki dokular, adsız gruplar ve .skp ölçeği için düzeltmeler; daha hızlı görüntüleyici. Açıklık kesme katmanları ve artık aynalanmayan Fotoğraftan kamera.",
- "Ukrainian translation of the interface. The request for hinges.": "Arayüzün Ukraynaca çevirisi. Menteşe isteği."
+ "Ukrainian translation of the interface. The request for hinges.": "Arayüzün Ukraynaca çevirisi. Menteşe isteği.",
+ "Whole text": "Tüm metin",
+ "Letter body": "Harf gövdesi",
+ "Height measures:": "Yükseklik ölçümü:",
+ "Whole text: lowest to highest point, accents and tone marks included. Letter body: the height of one base letter (H, or ก in Thai); marks above and below add to it. Automatic: letter body for Thai text, whole text otherwise.": "Tüm metin: en alçak noktadan en yükseğe, aksan ve ton işaretleri dahil. Harf gövdesi: tek bir temel harfin yüksekliği (H ya da Tay dilinde ก); üstteki ve alttaki işaretler buna eklenir. Otomatik: Tay metni için harf gövdesi, diğerlerinde tüm metin.",
+ "Thai edition by": "Tayca sürüm:",
+ "Source code of this edition": "Bu sürümün kaynak kodu"
 }

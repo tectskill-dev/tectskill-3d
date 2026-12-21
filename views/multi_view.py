@@ -43,6 +43,8 @@ of the views (a line also to its other half), and Esc leaves them as they were.
 """
 from __future__ import annotations
 
+from core.brand import APP_NAME
+
 from PySide6.QtCore import (QEvent, QLine, QObject, QPoint, QPointF, QRectF,
                             QSettings, QSize, Qt, Signal)
 from PySide6.QtGui import QColor, QCursor, QKeySequence, QPainter, QPen
@@ -1385,7 +1387,7 @@ class ViewGrid(QWidget):
         self._exchanged = False
         #: The project's name, for the title of a view's own window: the
         #: main window says it (MainWindow._view_grid_of).
-        self.project_name = lambda: "IngeTrazo"
+        self.project_name = lambda: APP_NAME
         main_viewport.sceneVersionChanged.connect(self._repaint_extras)
         self._apply()
 

@@ -14,6 +14,8 @@ system's cache: the loader that follows does not wait again.
 """
 from __future__ import annotations
 
+from core.brand import APP_NAME
+
 import threading
 
 from PySide6.QtCore import QEventLoop, Qt, QTimer
@@ -72,7 +74,7 @@ def file_arrived(parent, path, patience: float = PATIENCE,
     dlg = QProgressDialog(
         tr("Waiting for {name}…\nIts drive or cloud folder has not "
            "delivered it yet.", name=path.name), tr("Cancel"), 0, 0, parent)
-    dlg.setWindowTitle("IngeTrazo")
+    dlg.setWindowTitle(APP_NAME)
     dlg.setWindowModality(Qt.WindowModal)
     dlg.setMinimumDuration(0)
     dlg.show()
